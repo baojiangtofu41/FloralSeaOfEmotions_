@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emotion Garden: Pluck & Release</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+  <!-- 使用最新版 ml5 以支持多模型 -->
+  <script src="https://unpkg.com/ml5@1.0.1/dist/ml5.min.js"></script>
+</head>
+<body>
+  <div id="ui-layer">
+    <div id="loading-text">系统初始化中... (加载面部和手部模型)</div>
+    <div id="instruction">捏合食指与拇指，从脸上“摘下”花朵，松开手放飞</div>
+  </div>
+  <script src="EmotionAnalysis.js"></script>
+  <script src="Flower.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>

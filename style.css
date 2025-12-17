@@ -1,0 +1,4 @@
+body { margin: 0; padding: 0; background-color: #050510; overflow: hidden; font-family: sans-serif; }
+#ui-layer { position: absolute; bottom: 30px; left: 0; width: 100%; text-align: center; pointer-events: none; z-index: 10; }
+#loading-text { color: #00ff00; font-size: 14px; margin-bottom: 10px; }
+#instruction { color: rgba(255,255,255,0.6); font-size: 12px; letter-spacing: 1px; }
